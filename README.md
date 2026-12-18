@@ -24,7 +24,7 @@ I do software dev, frontend, backend, and games.
 <h3><b> Projects: </b></h3>
 <div>
 <img src="gg_gameplay.gif" width="119" height="79" align="left">
-<b> ּ&nbsp;&nbsp; ✿ Grow a Garden </b>
+<b>&nbsp;&nbsp; ✿ Grow a Garden </b>
 <br>
 &nbsp;&nbsp; Play here: https://rencarle.github.io/Grow-a-Garden/
 <br>
@@ -33,7 +33,7 @@ I do software dev, frontend, backend, and games.
 &nbsp;&nbsp; <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000">
 <img src="https://img.shields.io/badge/p5.js-ED225D?logo=p5.js&logoColor=fff">
 </div>
-
+<br>
 <div>
 <img src="tomatito_gameplay.gif" width="85" height="98" align="left">
 <b> &nbsp;&nbsp; 🍅 Help Tomatito Cross The Road </b>
