@@ -1,5 +1,5 @@
 <div>
-<img src="031A3213-2.jpg" width="200" height="100" align="left" hspace="20">
+<img src="assets/hi.gif" width="160" height="120" align="left" hspace="20">
 
 <h3 ><b> Hi! I'm Renee, a CS Student based in the USA</b></h3>
 
@@ -23,7 +23,7 @@ I do software dev, frontend, backend, and games.
 
 <h3><b> Projects: </b></h3>
 <div>
-<img src="gg_gameplay.gif" width="119" height="79" align="left">
+<img src="assets/gg_gameplay.gif" width="119" height="79" align="left">
 <b>&nbsp;&nbsp; ✿ Grow a Garden </b>
 <br>
 &nbsp;&nbsp; Play here: https://rencarle.github.io/Grow-a-Garden/
@@ -35,7 +35,7 @@ I do software dev, frontend, backend, and games.
 </div>
 <br>
 <div>
-<img src="tomatito_gameplay.gif" width="85" height="98" align="left">
+<img src="assets/tomatito_gameplay.gif" width="85" height="98" align="left">
 <b> &nbsp;&nbsp; 🍅 Help Tomatito Cross The Road </b>
 <br>
 &nbsp;&nbsp; Play here: https://rencarle.github.io/Help-Tomatito-Cross-the-Road/
