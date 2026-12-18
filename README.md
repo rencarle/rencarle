@@ -50,7 +50,7 @@ I do software dev, frontend, backend, and games.
 
 <h3><b> Contributions: </b></h3>
 <dl>
-    <dt><b>Automated Facial Expressions Feature for UNOMi Blender Plugin</b>n</dt>
+    <dt><b>Automated Facial Expressions Feature for UNOMi Blender Plugin</b></dt>
     <dd>!!! Currently working on it !!!</dd>
     <dt><b>Sidequest for Threadbare</b></dt>
     <dd>✮ <a href="https://lnkd.in/p/gUTu4gGK">Showcase</a></dd>
