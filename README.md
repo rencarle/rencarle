@@ -6,8 +6,8 @@
 I am currently doing my BS in Computer Science (Software Development) and my MS in Computer Science (AI).
 I do software dev, frontend, backend, and games.
 </div>
-
-<div align="center"><b> 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞</b></div>
+<br>
+<div align="center"><b> 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝 𓆝 𓆟 𓆞 𓆟 𓆝</b></div>
 
 <h3><b> Contact Me: </b></h3>
 <a href="https://www.linkedin.com/in/renee-cardoza-leon/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"></a>
