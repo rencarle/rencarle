@@ -3,7 +3,7 @@
 
 <h3 ><b> Hi! I'm Renee, a CS Student based in the USA</b></h3>
 
-I am currently doing my BS in Computer Science (Software Development) and my MS in Computer Science (AI).
+I am currently doing my BS in Computer Science (Software Development).
 I do software dev, frontend, backend, and games.
 </div>
 <br>
